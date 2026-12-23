@@ -8,6 +8,6 @@ def table_func(n):
 
 table_func(3)
 print("global outside functions:", age)
-
+# n can't be accessed outside
 
 
